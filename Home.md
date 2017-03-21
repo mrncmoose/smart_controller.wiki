@@ -36,7 +36,7 @@ for pin ID’s on Raspberry, see:
 </tr></table>
 
 Old pinout of Raspberry PI:
-
+![](https://elementztechblog.files.wordpress.com/2014/09/raspberry-pi-gpio.png)
 Basic article on controlling the relays:
 <https://elementztechblog.wordpress.com/2014/09/09/controlling-relay-boards-using-raspberrypi/>
 
